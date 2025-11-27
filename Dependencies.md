@@ -24,5 +24,21 @@
 - Git GUI Tools (optional)
 - GitHub CLI (optional)
 
+## GitHub Repository
+- **Repository Name:** Projekt_GIT_GITHUB
+- **Owner:** steffenvolbeat
+- **URL (SSH):** git@github.com:steffenvolbeat/Projekt_GIT_GITHUB.git
+- **Branch:** main
+- **Status:** Aktiv und synchronisiert ✓
+
+## Git Operationen durchgeführt
+- ✓ git init
+- ✓ git add
+- ✓ git commit
+- ✓ git remote add origin
+- ✓ git push origin main
+- ✓ git pull origin main
+- ✓ git merge
+
 ## Letzte Aktualisierung
-27.11.2025 - Initiale Struktur erstellt
+27.11.2025 - Projekt erfolgreich abgeschlossen, alle Git-Operationen funktionieren
