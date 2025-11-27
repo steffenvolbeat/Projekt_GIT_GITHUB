@@ -16,7 +16,8 @@ Projekt_GIT & GITHUB/
 ├── Dependencies.md
 ├── PrismaDocu.md
 ├── JEST.md
-└── CYPRESS.md
+├── CYPRESS.md
+└── NodeJS_NPM.md
 ```
 
 ## Durchgeführte Schritte
